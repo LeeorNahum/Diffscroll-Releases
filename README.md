@@ -6,14 +6,10 @@ This repository exists only to host release binaries. There is no source code he
 
 ## Downloads
 
-Every published build appears on the [Releases page](../../releases) with:
+Get the newest build from the [latest release](../../releases/latest). Every release carries:
 
-- A per-user Windows x86-64 installer
+- A per-user Windows x86-64 installer, signed and timestamped
 - Linux x86-64 AppImage and deb packages
 - A `SHA256SUMS.txt` covering every file in that release
 
-Verify a download against its checksum before installing it.
-
-## Nothing is released yet
-
-The first public build has not shipped. When it does, it appears here and at [diffscroll.dev](https://diffscroll.dev).
+Verify a download against its checksum before installing it. On Windows you can also confirm the publisher in the file's Properties, under Digital Signatures.
